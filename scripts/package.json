@@ -1,0 +1,29 @@
+{
+  "name": "@workspace/scripts",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "hello": "tsx ./src/hello.ts",
+    "export-db": "tsx ./src/export-data.ts",
+    "import-db": "tsx ./src/import-db.ts",
+    "import-reactions": "tsx ./src/import-reactions.ts",
+    "reset-admin": "tsx ./src/reset-admin.ts",
+    "download-storage": "tsx ./src/download-storage.ts",
+    "upload-storage": "tsx ./src/upload-storage.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@google-cloud/storage": "^7.16.0",
+    "bcryptjs": "^3.0.3",
+    "mime-types": "^2.1.35",
+    "pg": "^8.20.0"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^3.0.0",
+    "@types/mime-types": "^2.1.4",
+    "@types/node": "catalog:",
+    "@types/pg": "^8.20.0",
+    "tsx": "catalog:"
+  }
+}

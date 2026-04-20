@@ -1,0 +1,27 @@
+kind = "mobile"
+previewPath = "/connect-mobile/"
+title = "Connect Mobile"
+version = "1.0.0"
+id = "artifacts/connect-mobile"
+router = "expo-domain"
+
+[[integratedSkills]]
+name = "expo"
+version = "1.0.0"
+
+[[services]]
+ensurePreviewReachable = "/status"
+name = "expo"
+paths = [ "/connect-mobile/" ]
+localPort = 22454
+
+[services.development]
+run = "pnpm --filter @workspace/connect-mobile run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/connect-mobile", "run", "build" ]
+run = [ "pnpm", "--filter", "@workspace/connect-mobile", "run", "serve" ]
+
+[services.env]
+PORT = "22454"
+BASE_PATH = "/connect-mobile/"
